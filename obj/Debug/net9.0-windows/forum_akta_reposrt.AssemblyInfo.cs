@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("forum_akta_reposrt")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+85c20ca6958cf57732b1834a88601467e8b37f45")]
 [assembly: System.Reflection.AssemblyProductAttribute("forum_akta_reposrt")]
 [assembly: System.Reflection.AssemblyTitleAttribute("forum_akta_reposrt")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

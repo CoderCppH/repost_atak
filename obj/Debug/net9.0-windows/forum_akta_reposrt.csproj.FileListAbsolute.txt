@@ -140,3 +140,8 @@ D:\IT\Projects\C#\forum_akta_reposrt\forum_akta_reposrt\obj\Debug\net9.0-windows
 D:\IT\Projects\C#\forum_akta_reposrt\forum_akta_reposrt\obj\Debug\net9.0-windows\forum_akta_reposrt.pdb
 D:\IT\Projects\C#\forum_akta_reposrt\forum_akta_reposrt\obj\Debug\net9.0-windows\forum_akta_reposrt.genruntimeconfig.cache
 D:\IT\Projects\C#\forum_akta_reposrt\forum_akta_reposrt\obj\Debug\net9.0-windows\ref\forum_akta_reposrt.dll
+D:\IT\Projects\C#\forum_akta_reposrt\forum_akta_reposrt\obj\Debug\net9.0-windows\Pages\PageShowList.g.cs
+D:\IT\Projects\C#\forum_akta_reposrt\forum_akta_reposrt\obj\Debug\net9.0-windows\Pages\PageShowList.baml
+D:\IT\Projects\C#\forum_akta_reposrt\forum_akta_reposrt\obj\Debug\net9.0-windows\forum_akta_reposrt.sourcelink.json
+D:\IT\Projects\C#\forum_akta_reposrt\forum_akta_reposrt\obj\Debug\net9.0-windows\Pages\PageItem.g.cs
+D:\IT\Projects\C#\forum_akta_reposrt\forum_akta_reposrt\obj\Debug\net9.0-windows\Pages\PageItem.baml
